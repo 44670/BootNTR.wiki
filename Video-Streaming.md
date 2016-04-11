@@ -18,7 +18,7 @@ for most times, try to move your console, set the radio power on router or chang
 
 5. Wifi AP should be connected to Internet or configure 3DS with FakeProxy. 3DS will disconnect the WiFi AP if no internet connection was detected. It could be avoided by starting FakeProxy on the PC(START.bat), setting proxy address to PC's IP  address and proxy port to 3000 on the 3DS. You should also open the TCP port 3000 in the firewall settings of your PC. The FakeProxy itself will not allow internet connections.
 
-6. Be careful with auto-update. 3DS will download update packages automatically when connected to Internet. If you don't like your 3DS to be auto-upgraded, you may block the update connections on the router's firewall setting, or setting up the FakeProxy, or using TubeHax DNS.
+6. Be careful with auto-update. 3DS will download update packages automatically when connected to Internet. If you don't like your 3DS to be auto-upgraded, you may block the update connections on the router's firewall setting, or setting up the FakeProxy.
 
 # How to activate video streaming
 
