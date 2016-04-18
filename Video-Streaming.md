@@ -37,3 +37,46 @@ for most times, try to move your console, set the radio power on router or chang
 
 7. Normally you can view game screens in NTRViewer, take a look at the quality in the console output and adjust your WiFi AP if quality is too low.
 
+# Reference
+
+**NTR Debugger**
+
+The remoteplay() command in NTR Debugger have some arguments:
+
+priorityMode (Default 0): Controls which screen has the priority to be transfered, 0 for top screen, 1 for bottom screen.
+
+priorityFactor (Default 5): Controls the priority promoted screen's frame-rate factor. When it is set to 1, the top screen have same frame-rate with bottom. When set to 0, only the screen set by priorityMode will be displayed.
+
+quality (Default 90): Controls the JPEG compression quality (1~100).
+
+qosValue (Default 20.0): Limit the bandwidth to work on different wireless environments, the actual bandwidth cost may much lower than this value. Set to 25, 30 or even higher on good wireless environments, set 15 if the WiFi quality is not good. Set qosValue higher than 100 to disable the QoS feature.
+
+
+Example: 
+
+remoteplay(priorityMode = 0, priorityFactor = 5, quality = 90, qosValue = 20)
+
+
+**NTRViewer**
+
+The NTRViewer.exe has some command-line options:
+
+-l 1    Set Upper-Down layout.
+
+-l 0    Set Left-Right layout.
+
+-t 1.00 Set top screen scale factor.
+
+-b 1.00 Set bottom screen scale factor.
+
+Example:
+
+NTRViewer.exe -l 1 -t 1.0 -b 0.5
+
+** Misc **
+
+Some games will disable Wi-Fi connection after it started, to prevent the Wi-Fi to be disconnected, use the following command in NTR Debugger before starting the game:
+
+write(0x0105AE4, (0x70, 0x47), pid=0x1a)
+
+It will also prevent 3DS from re-connection a previously-disconnected Wi-Fi AP.
