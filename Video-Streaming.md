@@ -73,7 +73,7 @@ Example:
 
 NTRViewer.exe -l 1 -t 1.0 -b 0.5
 
-** Misc **
+**Misc**
 
 Some games will disable Wi-Fi connection after it started, to prevent the Wi-Fi to be disconnected, use the following command in NTR Debugger before starting the game:
 
