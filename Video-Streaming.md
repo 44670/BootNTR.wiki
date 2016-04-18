@@ -79,4 +79,4 @@ Some games will disable Wi-Fi connection after it started, to prevent the Wi-Fi 
 
 write(0x0105AE4, (0x70, 0x47), pid=0x1a)
 
-It will also prevent 3DS from re-connection a previously-disconnected Wi-Fi AP.
+It will also prevent 3DS from re-connecting a previously-disconnected Wi-Fi AP.
