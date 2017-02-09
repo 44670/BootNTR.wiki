@@ -1,6 +1,8 @@
 Normally O3DS will reboot before launching "extended memory games" and NTR is not running after reboots. This issue could be solved by using BootNTR-Mode3.
 
-BootNTR-Mode3 is a special build of BootNTR for running NTR with extended memory games on Old3DS. It is no use to install BootNTR-Mode3 on New3DS since the original one works just fine.
+BootNTR-Mode3 is a special build of BootNTR for running NTR with extended memory games on Old3DS. 
+
+It is no use to install BootNTR-Mode3 on New3DS since the original one works just fine.
 
 # How to launch extended memory games with NTR
 
