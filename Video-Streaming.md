@@ -78,10 +78,16 @@ NTRViewer.exe -l 1 -t 1.0 -b 0.5
 
 Some game disables Wi-Fi connection after it has started, which can cause the Wi-Fi to disconnect. 
 
-If this is the case, use the following command in NTR Debugger before start the game:
+If this is the case, use the following command according to the firmware version of your 3ds in NTR Debugger before start the game:
 
+Firmware <= 11.3:
 ```
 write(0x0105AE4, (0x70, 0x47), pid=0x1a)
+```
+
+Firmware = 11.4:
+```
+write(0x00105B00, (0x70, 0x47), pid=0x1a)
 ```
 
 This will also prevent 3DS re-connecting a previously-disconnected Wi-Fi AP.
